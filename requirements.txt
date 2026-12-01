@@ -1,0 +1,8 @@
+faster-whisper
+sounddevice
+soundfile
+pynput
+pyperclip
+customtkinter
+numpy
+keyring
