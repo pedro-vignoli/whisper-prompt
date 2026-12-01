@@ -99,4 +99,4 @@ In the Ditado mode nothing leaves your computer. In the Corrigir and Prompt mode
 
 ## License
 
-MIT. Use it, change it and share it freely.
+[PolyForm Noncommercial 1.0.0](LICENSE). Free to use, change and share for personal and noncommercial purposes. Selling it or using it commercially is not allowed.
