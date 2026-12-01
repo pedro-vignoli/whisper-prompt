@@ -51,8 +51,8 @@ São três modos. Aperte `F10` para trocar:
 ## Como executar
 
 ```
-git clone https://github.com/pedro-vignoli/projeto-whisper-prompt.git
-cd projeto-whisper-prompt
+git clone https://github.com/pedro-vignoli/whisper-prompt.git
+cd whisper-prompt
 python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
 run.bat
